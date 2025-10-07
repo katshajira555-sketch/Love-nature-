@@ -1,0 +1,14 @@
+body{
+    font-family:'Times New Roman', Times, serif;
+    background-color: rgb(240, 186, 217);
+}
+.image{
+    height: 120px;
+    width: 120px;
+    border-radius: 50%;
+    border: 2px solid purple;
+    object-fit: cover;
+}
+h1,h2,h3,h4{
+    color: rgb(56, 3, 56);
+}
